@@ -1,0 +1,36 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:postgresql://localhost:5432/auth
+    username: postgres
+    password: 123
+    driver-class-name: org.postgresql.Driver
+
+  liquibase:
+    change-log: classpath:liquibase/changelog-master.yml
+    enabled: true
+  jpa:
+    show-sql: true
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: ibrahimreshid7@gmail.com
+    password: swmvijtgvscxgnym
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+  security:
+    user:
+      name: admin
+      password: admin
+
+#jwt:
+#  secret: mysecretkeymysecretkeymysecretkey
+#  expiration-ms: 3600000
